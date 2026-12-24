@@ -1,6 +1,6 @@
 # Real-Time Small QR Code Decoding under a Per-Frame Deadline on an Embedded CPU--NPU Platform
 
-Code, trained models, and per-frame logs accompanying the *Journal of Systems Architecture* manuscript by Qiong Ma and He Hu (School of Information, Renmin University of China). Contact: He Hu, hehu@ruc.edu.cn.
+Code, trained models, and per-frame logs accompanying the *Journal of Systems Architecture* manuscript by Qiong Ma and He Hu (School of Information, Renmin University of China). Contact: Qiong Ma, alexma3026@gmail.com; He Hu, hehu@ruc.edu.cn.
 
 Repository: https://github.com/alexma3026-ship-it/modarnet
 
