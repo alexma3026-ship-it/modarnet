@@ -19,6 +19,9 @@ python scheduling/live_checks.py
 # intervals, processed-frame intervals, relaxed deadlines, and time to first read
 python scheduling/block_intervals.py
 
+# Section 6.4: P0 run of the adapted EgoQR against orig
+python scheduling/p0_egoqr.py
+
 # Tables 3 and 5: recount reads from per-crop results
 python evaluation/summarize_crops.py
 
@@ -45,7 +48,7 @@ The comparisons with `orig` in the paper use 10-frame circular block resampling,
 | --- | --- |
 | `homography/` | Dependency-free C99 12-corner rectification used in the preview service |
 | `modarnet/` | Standalone ModARNet and single-scale ablation, RKNN export script, deployed ONNX/RKNN model, multi-seed summaries |
-| `scheduling/` | Per-frame logs of the 12 live sessions and the P2 timing session, the `orig` frames of the 12 sessions (`logs/orig_live.csv`), the timestamped log rows of all schedules including the adapted EgoQR (`logs/live_sessions/`), and the three evaluation scripts |
+| `scheduling/` | Per-frame logs of the 12 live sessions and the P2 timing session, the `orig` frames of the 12 sessions (`logs/orig_live.csv`), the timestamped log rows of all schedules including the adapted EgoQR (`logs/live_sessions/`), the P0 run of EgoQR against `orig` (`logs/p0_egoqr_vs_orig.txt`), and the four evaluation scripts |
 | `models/table3_4/` | ONNX and RK3568 INT8 RKNN files of the retrained networks and ModARNet variants |
 | `models/checkpoints/` | PyTorch weights of the ModARNet variants and the single-scale network, including repeated seeds |
 | `models/barber/` | BarBeR-trained models: 8 networks x 4 folds (seed 0), plus seeds 1 and 2 for ModARNet and ECBSR-M4C16 |
@@ -79,7 +82,7 @@ Entry points: `calc16/makedata.py` (preview simulator and training sets), `calc1
 ## Not Included
 
 - Camera preview images and videos.
-- The P0 debugging logs and the device-log rows outside the session windows.
+- The other P0 debugging logs and the device-log rows outside the session windows.
 - The `SinkNode::DeliverBuffer` camera HAL hook, which links against vendor camera headers distributed under board-vendor SDK terms.
 - WeChat model weights and the WeChat replay logs.
 - Decoded output images of the BarBeR board runs (about 2 GB for seeds 1 and 2 alone).
