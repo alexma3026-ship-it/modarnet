@@ -1,4 +1,4 @@
-"""Recount the per-crop results behind Tables 3 and 4.
+"""Recount the per-crop results behind Tables 3 and 5.
 
     python evaluation/summarize_crops.py
 

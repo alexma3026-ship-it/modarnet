@@ -1,4 +1,4 @@
-"""Recount the BarBeR on-board INT8 reads of Table 5.
+"""Recount the BarBeR on-board INT8 reads of Table 4.
 
     python barber/summarize_barber.py
 """
