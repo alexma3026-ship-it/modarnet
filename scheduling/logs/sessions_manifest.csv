@@ -1,0 +1,14 @@
+session_id,batch,scene,qr_version,carrier,eligible_frames
+P1_near_to_far,P1,Near-to-far (3 clips),V1,Screen,90
+P2_lit_room,P2,Lit room,V1,Screen,45
+P2_dim_room,P2,Dim room,V1,Screen,28
+P2_defocus,P2,Blurred code,V1,Screen,327
+P2_far_small,P2,Far small code,V1,Screen,105
+P2_paper_dim,P2,"Paper, dim",V1,Paper,238
+P2_new_content,P2,New content,V1,Screen,193
+P2_version2,P2,Version 2,V2,Screen,255
+P3_defocus,P3,Blurred code,V1,Screen,341
+P3_version2,P3,Version 2,V2,Screen,209
+P3_paper_dim,P3,"Paper, dim",V1,Paper,71
+P3_lit_room,P3,Lit room,V1,Screen,152
+P2_timing,P2_timing,Timing session,V1,Screen,528

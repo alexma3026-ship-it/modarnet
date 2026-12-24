@@ -1,0 +1,10 @@
+{
+ "net": "tsr_c8",
+ "fold": 3,
+ "count": 2128,
+ "zxing": 898,
+ "median_us": 10055,
+ "p90_us": 10094,
+ "board": "img 0\nimg 200\nimg 400\nimg 600\nimg 800\nimg 1000\nimg 1200\nimg 1400\nimg 1600\nimg 1800\nimg 2000\nFREQ 594000000\nSHAPE 128 128 1 256 256 1\nMEDIAN 10055\nP90 10094\nP99 10177\nN 2128",
+ "seed": 0
+}

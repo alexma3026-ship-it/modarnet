@@ -1,0 +1,10 @@
+{
+ "net": "ecbsr_M4C16",
+ "seed": 2,
+ "fold": 1,
+ "count": 1925,
+ "zxing": 902,
+ "median_us": 3137,
+ "p90_us": 3171,
+ "board": "img 0\nimg 200\nimg 400\nimg 600\nimg 800\nimg 1000\nimg 1200\nimg 1400\nimg 1600\nimg 1800\nFREQ 594000000\nSHAPE 128 128 1 256 256 1\nMEDIAN 3137\nP90 3171\nP99 3224\nN 1925"
+}

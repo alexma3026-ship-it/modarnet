@@ -1,0 +1,10 @@
+{
+ "net": "ours",
+ "fold": 2,
+ "count": 2121,
+ "zxing": 1005,
+ "median_us": 7195,
+ "p90_us": 7224,
+ "board": "img 0\nimg 200\nimg 400\nimg 600\nimg 800\nimg 1000\nimg 1200\nimg 1400\nimg 1600\nimg 1800\nimg 2000\nFREQ 594000000\nSHAPE 128 128 1 256 256 1\nMEDIAN 7195\nP90 7224\nP99 7279\nN 2121",
+ "seed": 0
+}

@@ -1,0 +1,10 @@
+{
+ "net": "spanv2_c8",
+ "fold": 0,
+ "count": 1988,
+ "zxing": 898,
+ "median_us": 8455,
+ "p90_us": 8497,
+ "board": "img 0\nimg 200\nimg 400\nimg 600\nimg 800\nimg 1000\nimg 1200\nimg 1400\nimg 1600\nimg 1800\nFREQ 594000000\nSHAPE 128 128 1 256 256 1\nMEDIAN 8456\nP90 8497\nP99 8560\nN 1988",
+ "seed": 0
+}
